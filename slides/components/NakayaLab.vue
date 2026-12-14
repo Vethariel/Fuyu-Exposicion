@@ -122,7 +122,7 @@ const vapor = Array.from({ length: 22 }, (_, i) => ({ x: 120 + ((i * 41) % 100),
     <div class="side">
       <Transition name="swap" mode="out-in">
         <div v-if="step < 3" key="card" class="card">
-          <div class="role">物理学者</div>
+          <div class="role">科学者</div>
           <div class="name mincho">中谷宇吉郎</div>
           <div class="years">1900 — 1962</div>
           <div class="year mincho" :class="{ on: step >= 2 }">

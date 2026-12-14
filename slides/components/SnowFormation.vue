@@ -44,7 +44,7 @@ watch(step, (n, o) => {
     g.value = target.value.g
 })
 
-const captions = ['雲', 'ちり', '六角形', '六本の枝', '水蒸気', '落ちる', '成長', '一つに']
+const captions = ['雲', 'ちり', '六角形', '六本の枝', '水蒸気', '落ちる', '大きく', '一つに']
 const cap = computed(() => captions[Math.min(step.value, captions.length - 1)])
 
 // nube hecha de micro-gotitas

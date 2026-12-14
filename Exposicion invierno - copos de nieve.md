@@ -1,6 +1,6 @@
 # 冬のいちばん好きなもの：雪の結晶
 
-Exposición en japonés · Duración estimada: ~4-5 minutos (1247 moras)
+Exposición en japonés · Duración estimada: ~4-5 minutos (1268 moras)
 
 ---
 
@@ -113,40 +113,43 @@ Exposición en japonés · Duración estimada: ~4-5 minutos (1247 moras)
 
 ### Frase 6
 
-**Japonés:** 真っ白な景色ほど美しいものは、なかなかないと思います。
+**Japonés:** 真っ白な景色は、本当にきれいだと思います。
 
-**Hiragana:** まっしろな けしきほど うつくしい ものは、なかなか ないと おもいます。
+**Hiragana:** まっしろな けしきは、ほんとうに きれいだと おもいます。
 
-**Traducción:** Creo que hay pocas cosas tan hermosas como un paisaje completamente blanco.
+**Traducción:** Creo que un paisaje completamente blanco es realmente hermoso.
 
 **Vocabulario:**
 
 - 真っ白（まっしろ）: blanco puro
-- 美しい（うつくしい）: hermoso
-- なかなか〜ない: difícilmente, casi no
+- 景色（けしき）: paisaje
+- 本当に（ほんとうに）: realmente
+- きれい: bonito, hermoso
 
 **Gramática:**
 
-- AほどB（もの）はない: "no hay nada tan B como A" (N3)
-- 〜と思います: "creo que ~"
+- 〜だと思います: "creo que ~" (con adjetivo な: きれい**だ**と思います)
 
 ### Frase 7
 
-**Japonés:** そして、この美しい景色を作り出しているのは、ほかでもない「雪の結晶」です。
+**Japonés:** そして、この景色を作っているのは、「雪の結晶」です。英語で言うと、スノーフレークです。
 
-**Hiragana:** そして、この うつくしい けしきを つくりだして いるのは、ほかでもない「ゆきの けっしょう」です。
+**Hiragana:** そして、この けしきを つくって いるのは、「ゆきの けっしょう」です。えいごで いうと、スノーフレークです。
 
-**Traducción:** Y lo que crea este hermoso paisaje no es nada más ni nada menos que los copos de nieve.
+**Traducción:** Y lo que crea este paisaje son los "cristales de nieve". Dicho en inglés: snowflakes.
 
 **Vocabulario:**
 
-- 作り出す（つくりだす）: crear, dar origen a
-- ほかでもない: nada más y nada menos que, precisamente
+- 作る（つくる）: hacer, crear
 - 雪の結晶（ゆきのけっしょう）: copo de nieve (cristal de nieve)
+- 英語（えいご）: inglés
+- スノーフレーク: snowflake
 
 **Gramática:**
 
 - 〜ているのは、…です: "lo que está ~ es…" (revelación al final)
+- 英語で言うと: "dicho en inglés"
+- スノーフレーク asegura que todos entiendan 結晶 la primera vez que lo oyen, justo cuando llega la primera ráfaga de copos
 
 ---
 
@@ -209,31 +212,28 @@ Exposición en japonés · Duración estimada: ~4-5 minutos (1247 moras)
 
 ### Frase 11
 
-**Japonés:** 紙を中心から放射状に折って、ふちをはさみで切ると、毎回見とれてしまうような形ができました。
+**Japonés:** 紙を何回も折って、まわりをはさみで切ると、毎回とてもきれいな形ができました。
 
-**Hiragana:** かみを ちゅうしんから ほうしゃじょうに おって、ふちを はさみで きると、まいかい みとれて しまう ような かたちが できました。
+**Hiragana:** かみを なんかいも おって、まわりを はさみで きると、まいかい とても きれいな かたちが できました。
 
-**Traducción:** Al doblar una hoja radialmente desde el centro y cortar los bordes con tijeras, siempre salían formas fascinantes.
+**Traducción:** Al doblar el papel varias veces y cortar los bordes con tijeras, cada vez salía una forma muy bonita.
 
 **Vocabulario:**
 
 - 紙（かみ）: papel
-- 中心（ちゅうしん）: centro
-- 放射状（ほうしゃじょう）: radial
+- 何回も（なんかいも）: muchas veces
 - 折る（おる）: doblar
-- ふち: borde
+- まわり: alrededor, el borde
 - はさみ: tijeras
 - 切る（きる）: cortar
 - 毎回（まいかい）: cada vez
-- 見とれる（みとれる）: quedarse embobado mirando
 - 形（かたち）: forma
 
 **Gramática:**
 
 - 〜て、〜: forma て para encadenar acciones
 - 〜と、…: resultado que se repetía cada vez ("al ~, salía…")
-- 〜てしまう: acción espontánea o inevitable
-- 〜ような: "como, tipo" (modifica al sustantivo)
+- 〜ができる: "se forma ~, sale ~"
 
 ### Frase 12
 
@@ -257,39 +257,37 @@ Exposición en japonés · Duración estimada: ~4-5 minutos (1247 moras)
 
 ### Frase 13
 
-**Japonés:** 雪の結晶でいちばん心をひかれるのは、そのさまざまな形です。
+**Japonés:** 雪の結晶でいちばん好きなのは、そのいろいろな形です。
 
-**Hiragana:** ゆきの けっしょうで いちばん こころを ひかれるのは、その さまざまな かたちです。
+**Hiragana:** ゆきの けっしょうで いちばん すきなのは、その いろいろな かたちです。
 
-**Traducción:** Lo que más me llama la atención de los copos de nieve son sus diversas formas.
+**Traducción:** Lo que más me gusta de los copos de nieve son sus diferentes formas.
 
 **Vocabulario:**
 
-- 心をひかれる（こころをひかれる）: sentirse atraído
-- さまざま: diversos, variados
+- いろいろ: varios, de todo tipo
 
 **Gramática:**
 
-- 〜のは、…です: estructura de foco
-- ひかれる: forma pasiva de ひく ("ser atraído")
+- 〜のは、…です: estructura de foco ("lo que ~ es…")
 
 ### Frase 14
 
-**Japonés:** そして、その形ができるまでの過程も、とても面白いのです。
+**Japonés:** そして、その形ができるまでも、とても面白いのです。
 
-**Hiragana:** そして、その かたちが できるまでの かていも、とても おもしろいのです。
+**Hiragana:** そして、その かたちが できるまでも、とても おもしろいのです。
 
-**Traducción:** Y el proceso hasta que se forma también es muy interesante.
+**Traducción:** Y cómo llega a formarse también es muy interesante.
 
 **Vocabulario:**
 
-- 過程（かてい）: proceso
+- できる: formarse, hacerse
 - 面白い（おもしろい）: interesante
 
 **Gramática:**
 
-- 〜までの: "hasta ~" (modificando un sustantivo)
-- 〜のです: tono explicativo (se usa のです en toda la exposición para mantener el mismo registro)
+- 〜までも: "también (el camino) hasta ~"
+- 〜のです: tono explicativo
 
 ### Frase 15
 
@@ -331,6 +329,29 @@ Exposición en japonés · Duración estimada: ~4-5 minutos (1247 moras)
 
 ### Frase 17
 
+**Japonés:** ちりは、家のほこりよりもずっと小さくて、目に見えないつぶです。
+
+**Hiragana:** ちりは、いえの ほこりよりも ずっと ちいさくて、めに みえない つぶです。
+
+**Traducción:** La ちり (chiri) es mucho más pequeña que el polvo de la casa (ほこり): son partículas que no se ven a simple vista.
+
+**Vocabulario:**
+
+- ちり（塵）: partículas finísimas que flotan en el aire
+- ほこり（埃）: el polvo que se ve y se acumula en la casa
+- 家（いえ）: casa
+- ずっと: mucho (más)
+- 目に見えない（めにみえない）: invisible a simple vista
+- つぶ（粒）: partícula, grano
+
+**Gramática:**
+
+- AはBよりも〜: "A es más ~ que B"
+- 〜くて: une adjetivos い (小さくて、目に見えない)
+- Por qué ちり y no ほこり: las gotas de las nubes se forman sobre partículas diminutas del aire (polvo fino, sal del mar, ceniza), no sobre el polvo de la casa
+
+### Frase 18
+
 **Japonés:** 水が凍るとき、水の分子は六角形に並びます。
 
 **Hiragana:** みずが こおる とき、みずの ぶんしは ろっかくけいに ならびます。
@@ -348,7 +369,7 @@ Exposición en japonés · Duración estimada: ~4-5 minutos (1247 moras)
 - 〜とき: "cuando ~"
 - 〜に並ぶ: "ordenarse en forma de ~"
 
-### Frase 18
+### Frase 19
 
 **Japonés:** そのため、雪の結晶の多くは、六つの角や六本の枝を持った形をしています。
 
@@ -370,18 +391,19 @@ Exposición en japonés · Duración estimada: ~4-5 minutos (1247 moras)
 - 六本（ろっぽん）: contador 本 para objetos largos
 - 〜形をしている: "tener forma de ~"
 
-### Frase 19
+### Frase 20
 
-**Japonés:** その後、まわりの水蒸気が少しずつ結晶にくっついて氷になり、だんだん大きくなっていきます。
+**Japonés:** その後、まわりの空気の中の水、水蒸気が、少しずつ結晶にくっついて氷になり、だんだん大きくなっていきます。
 
-**Hiragana:** その あと、まわりの すいじょうきが すこしずつ けっしょうに くっついて こおりに なり、だんだん おおきく なって いきます。
+**Hiragana:** その あと、まわりの くうきの なかの みず、すいじょうきが、すこしずつ けっしょうに くっついて こおりに なり、だんだん おおきく なって いきます。
 
-**Traducción:** Luego, el vapor de agua de alrededor se va pegando poco a poco al cristal y se vuelve hielo, y este se hace cada vez más grande.
+**Traducción:** Luego, el agua que hay en el aire, el vapor de agua, se va pegando poco a poco al cristal, se vuelve hielo, y este se hace cada vez más grande.
 
 **Vocabulario:**
 
 - その後（そのあと）: después
-- 水蒸気（すいじょうき）: vapor de agua
+- 空気（くうき）: aire
+- 水蒸気（すいじょうき）: vapor de agua, "el agua del aire"
 - 少しずつ（すこしずつ）: poco a poco
 - くっつく: pegarse
 - 氷（こおり）: hielo
@@ -389,11 +411,12 @@ Exposición en japonés · Duración estimada: ~4-5 minutos (1247 moras)
 
 **Gramática:**
 
-- 氷になり、: forma de conexión (連用形) de なる, equivale a なって en estilo más formal
-- Nota científica: el vapor pasa directo a hielo sin ser líquido (昇華・しょうか), por eso 氷になる y no 凍る
+- 空気の中の水、水蒸気: primero la idea sencilla y después la palabra técnica que muestra la diapositiva
+- 氷になり、: forma de conexión (連用形) de なる, equivale a なって
 - 〜くなっていく: "irse volviendo ~" (cambio progresivo)
+- Nota científica: el vapor pasa directo a hielo sin ser líquido (昇華・しょうか), por eso 氷になる y no 凍る
 
-### Frase 20
+### Frase 21
 
 **Japonés:** そして十分に重くなると、雲から落ち始めます。
 
@@ -412,88 +435,87 @@ Exposición en japonés · Duración estimada: ~4-5 minutos (1247 moras)
 - 〜くなると: "cuando se vuelve ~"
 - 〜始める（はじめる）: "empezar a ~"
 
-### Frase 21
+### Frase 22
 
-**Japonés:** 落ちている間も、結晶は成長し続けます。
+**Japonés:** 落ちている間も、結晶は大きくなり続けます。
 
-**Hiragana:** おちて いる あいだも、けっしょうは せいちょうし つづけます。
+**Hiragana:** おちて いる あいだも、けっしょうは おおきく なり つづけます。
 
 **Traducción:** Mientras cae, el cristal sigue creciendo.
 
 **Vocabulario:**
 
 - 間（あいだ）: mientras, durante
-- 成長（せいちょう）: crecimiento
+- 大きくなる（おおきくなる）: crecer, hacerse grande
 
 **Gramática:**
 
 - 〜ている間も: "incluso mientras ~"
-- 〜続ける（つづける）: "seguir ~ando"
+- 〜続ける（つづける）: "seguir ~ando" (raíz なり + 続ける)
 
-### Frase 22
+### Frase 23
 
-**Japonés:** 気温や湿度のわずかな違いによって、一つ一つがまったく違う形になるのです。
+**Japonés:** 気温や空気の中の水の、少しの違いで、一つ一つがまったく違う形になるのです。
 
-**Hiragana:** きおんや しつどの わずかな ちがいに よって、ひとつひとつが まったく ちがう かたちに なるのです。
+**Hiragana:** きおんや くうきの なかの みずの、すこしの ちがいで、ひとつひとつが まったく ちがう かたちに なるのです。
 
-**Traducción:** Por las pequeñas diferencias de temperatura y humedad, cada uno termina con una forma completamente distinta.
+**Traducción:** Por pequeñas diferencias en la temperatura y en el agua del aire, cada uno termina con una forma completamente distinta.
 
 **Vocabulario:**
 
-- 気温（きおん）: temperatura del aire
-- 湿度（しつど）: humedad
-- わずか: mínimo, leve
+- 気温（きおん）: temperatura del aire (palabra típica del pronóstico del tiempo)
+- 少し（すこし）: un poco
 - 違い（ちがい）: diferencia
 - 一つ一つ（ひとつひとつ）: cada uno
 - まったく: completamente
 
 **Gramática:**
 
-- 〜によって: "según ~, debido a ~"
+- 〜で: causa ("por ~")
 - 〜になる: "volverse ~"
 - 〜のです: tono explicativo
 
-### Frase 23
+### Frase 24
 
-**Japonés:** さらに、結晶どうしがくっついて、一つになることもあります。
+**Japonés:** さらに、結晶と結晶がくっついて、一つになることもあります。
 
-**Hiragana:** さらに、けっしょうどうしが くっついて、ひとつに なる ことも あります。
+**Hiragana:** さらに、けっしょうと けっしょうが くっついて、ひとつに なる ことも あります。
 
-**Traducción:** Además, los cristales pueden unirse entre sí y volverse uno solo.
+**Traducción:** Además, a veces un cristal se pega con otro y se vuelven uno solo.
 
 **Vocabulario:**
 
 - さらに: además
-- どうし（同士）: entre sí (del mismo tipo)
 
 **Gramática:**
 
+- AとAが: "A y A (entre sí)"
 - 〜こともある: "a veces ~, también puede pasar que ~"
 
 ---
 
 ## 5. Por qué la nieve es blanca
 
-### Frase 24
+### Frase 25
 
-**Japonés:** 地面に落ちると、結晶は重なり合って、その美しい形は崩れてしまいます。
+**Japonés:** 地面に落ちると、結晶は重なって、そのきれいな形はこわれてしまいます。
 
-**Hiragana:** じめんに おちると、けっしょうは かさなりあって、その うつくしい かたちは くずれて しまいます。
+**Hiragana:** じめんに おちると、けっしょうは かさなって、その きれいな かたちは こわれて しまいます。
 
-**Traducción:** Cuando llegan al suelo, los cristales se amontonan y pierden su hermosa forma.
+**Traducción:** Cuando llegan al suelo, los cristales se amontonan y su forma bonita se rompe.
 
 **Vocabulario:**
 
 - 地面（じめん）: suelo
-- 重なり合う（かさなりあう）: superponerse, amontonarse
-- 崩れる（くずれる）: deshacerse, derrumbarse
+- 重なる（かさなる）: ponerse uno encima de otro, amontonarse
+- こわれる: romperse
 
 **Gramática:**
 
 - 〜と: "cuando ~" (consecuencia natural)
 - 〜てしまう: matiz de lástima o de algo irreversible
 
-### Frase 25
+### Frase 26
 
 **Japonés:** それでも、結晶と結晶の間には、たくさんの空気が残ります。
 
@@ -511,31 +533,32 @@ Exposición en japonés · Duración estimada: ~4-5 minutos (1247 moras)
 
 - AとAの間に: "entre A y A"
 
-### Frase 26
+### Frase 27
 
-**Japonés:** 結晶そのものは透明ですが、光がその間で何度もはね返ることで、雪は白く見えるのです。
+**Japonés:** 結晶は、本当は透明です。でも、光が結晶と結晶の間で何回もはね返るので、雪は白く見えるのです。
 
-**Hiragana:** けっしょう そのものは とうめいですが、ひかりが その あいだで なんども はねかえる ことで、ゆきは しろく みえるのです。
+**Hiragana:** けっしょうは、ほんとうは とうめいです。でも、ひかりが けっしょうと けっしょうの あいだで なんかいも はねかえるので、ゆきは しろく みえるのです。
 
-**Traducción:** Los cristales en sí son transparentes, pero como la luz rebota muchas veces entre ellos, la nieve se ve blanca.
+**Traducción:** En realidad, los cristales son transparentes. Pero como la luz rebota muchas veces entre ellos, la nieve se ve blanca.
 
 **Vocabulario:**
 
+- 本当は（ほんとうは）: en realidad
 - 透明（とうめい）: transparente
 - 光（ひかり）: luz
-- 何度も（なんども）: muchas veces
+- 何回も（なんかいも）: muchas veces
 - はね返る（はねかえる）: rebotar
 - 見える（みえる）: verse
 - 乱反射（らんはんしゃ）: reflexión difusa (término técnico, por si preguntan)
 
 **Gramática:**
 
-- 〜そのもの: "~ en sí mismo"
-- 〜ことで: "al ~, gracias a que ~"
+- 本当は〜。でも、…: "en realidad ~. Pero…" (dos frases cortas en vez de una larga)
+- 〜ので: "como ~, porque ~"
 - 〜く見える: "se ve ~"
-- 〜のです: explicación formal
+- 〜のです: explicación
 
-### Frase 27
+### Frase 28
 
 **Japonés:** そしてそれこそが、冬の景色をまるで別の世界のように見せているのです。
 
@@ -556,7 +579,7 @@ Exposición en japonés · Duración estimada: ~4-5 minutos (1247 moras)
 
 ## 6. Cierre: Ukichiro Nakaya
 
-### Frase 28
+### Frase 29
 
 **Japonés:** 最後に、一人の日本人の科学者を紹介したいと思います。
 
@@ -574,41 +597,41 @@ Exposición en japonés · Duración estimada: ~4-5 minutos (1247 moras)
 
 - 〜たいと思います: "quisiera ~" (forma suave y educada)
 
-### Frase 29
+### Frase 30
 
-**Japonés:** 中谷宇吉郎という物理学者です。
+**Japonés:** 中谷宇吉郎という科学者です。
 
-**Hiragana:** なかや うきちろうと いう ぶつりがくしゃです。
+**Hiragana:** なかや うきちろうと いう かがくしゃです。
 
-**Traducción:** Es un físico llamado Ukichiro Nakaya.
+**Traducción:** Es un científico llamado Ukichiro Nakaya.
 
 **Vocabulario:**
 
-- 物理学者（ぶつりがくしゃ）: físico
+- 科学者（かがくしゃ）: científico (por si preguntan: era físico, 物理学者・ぶつりがくしゃ)
 
 **Gramática:**
 
 - 〜という: "llamado ~"
 
-### Frase 30
+### Frase 31
 
-**Japonés:** 彼は1936年に、世界で初めて実験室で雪の結晶を作ることに成功しました。
+**Japonés:** 彼は1936年に、実験で、世界で初めて雪の結晶を作りました。
 
-**Hiragana:** かれは せんきゅうひゃく さんじゅうろくねんに、せかいで はじめて じっけんしつで ゆきの けっしょうを つくる ことに せいこう しました。
+**Hiragana:** かれは せんきゅうひゃく さんじゅうろくねんに、じっけんで、せかいで はじめて ゆきの けっしょうを つくりました。
 
-**Traducción:** En 1936, fue el primero en el mundo en crear copos de nieve en un laboratorio.
+**Traducción:** En 1936, con un experimento, fue el primero en el mundo en crear un cristal de nieve.
 
 **Vocabulario:**
 
+- 実験（じっけん）: experimento
 - 世界で初めて（せかいではじめて）: por primera vez en el mundo
-- 実験室（じっけんしつ）: laboratorio
-- 成功（せいこう）: éxito
 
 **Gramática:**
 
-- 〜ことに成功する: "lograr ~"
+- 〜で: medio ("con, mediante ~")
+- 〜年に: "en el año ~"
 
-### Frase 31
+### Frase 32
 
 **Japonés:** 最初の結晶は、なんとウサギの毛の先にできたのです。
 
@@ -630,26 +653,26 @@ Exposición en japonés · Duración estimada: ~4-5 minutos (1247 moras)
 - 〜にできる: "formarse en ~"
 - Dato por si preguntan: la superficie irregular del pelo de conejo sirve de "semilla" para que crezca un solo cristal limpio (12 de marzo de 1936, Universidad de Hokkaido)
 
-### Frase 32
+### Frase 33
 
-**Japonés:** そして、気温と水蒸気の量によって、結晶の形が決まることを明らかにしました。
+**Japonés:** そして、気温と空気の中の水の量で、結晶の形が変わることを見つけました。
 
-**Hiragana:** そして、きおんと すいじょうきの りょうに よって、けっしょうの かたちが きまる ことを あきらかに しました。
+**Hiragana:** そして、きおんと くうきの なかの みずの りょうで、けっしょうの かたちが かわる ことを みつけました。
 
-**Traducción:** Y demostró que la forma del cristal depende de la temperatura y de la cantidad de vapor de agua.
+**Traducción:** Y descubrió que la forma del cristal cambia según la temperatura y la cantidad de agua en el aire.
 
 **Vocabulario:**
 
 - 量（りょう）: cantidad
-- 決まる（きまる）: decidirse, determinarse
-- 明らかにする（あきらかにする）: aclarar, demostrar
+- 変わる（かわる）: cambiar
+- 見つける（みつける）: descubrir, encontrar
 
 **Gramática:**
 
-- 〜によって決まる: "se determina según ~"
-- 〜ことを明らかにする: "demostrar que ~"
+- 〜で: "según ~, por ~"
+- 〜ことを見つける: "descubrir que ~"
 
-### Frase 33
+### Frase 34
 
 **Japonés:** 中谷博士は、「雪は天から送られた手紙である」という言葉を残しています。
 
@@ -672,25 +695,28 @@ Exposición en japonés · Duración estimada: ~4-5 minutos (1247 moras)
 - 〜である: forma escrita de です
 - 「〜」という言葉: "la frase '~'"
 
-### Frase 34
+### Frase 35
 
-**Japonés:** 結晶の形を見れば、上空の様子がわかるからです。
+**Japonés:** 結晶の形を見ると、空の上がどんな天気か、わかるからです。
 
-**Hiragana:** けっしょうの かたちを みれば、じょうくうの ようすが わかる からです。
+**Hiragana:** けっしょうの かたちを みると、そらの うえが どんな てんきか、わかる からです。
 
-**Traducción:** Porque si miras la forma del cristal, puedes saber cómo estaba el cielo allá arriba.
+**Traducción:** Porque al mirar la forma del cristal, se puede saber qué tiempo hace allá arriba en el cielo.
 
 **Vocabulario:**
 
-- 上空（じょうくう）: el cielo en lo alto, las capas altas de la atmósfera
-- 様子（ようす）: estado, condiciones
+- 空の上（そらのうえ）: allá arriba en el cielo
+- 天気（てんき）: el tiempo (clima del momento)
+- わかる: entender, saber
 
 **Gramática:**
 
-- 〜ば: condicional ("si ~")
+- 〜と: "al ~"
+- どんな〜か: pregunta dentro de la frase ("qué ~")
 - 〜からです: "es porque ~"
+- Menciona 天気: conecta con el tema ⑤ 天気・気候 del 発表会
 
-### Frase 35
+### Frase 36
 
 **Japonés:** 私は、この言葉がとても好きです。
 
@@ -702,7 +728,7 @@ Exposición en japonés · Duración estimada: ~4-5 minutos (1247 moras)
 
 - 〜が好きです: "me gusta ~"
 
-### Frase 36
+### Frase 37
 
 **Japonés:** 寒いのは苦手ですが、いつか本物の雪を見に行って、空からの手紙を自分の目で読んでみたいです。
 
@@ -723,7 +749,7 @@ Exposición en japonés · Duración estimada: ~4-5 minutos (1247 moras)
 - 空からの: の después de から para modificar al sustantivo
 - Retoma 寒いのは苦手 de la frase 3: cierra el círculo del inicio
 
-### Frase 37
+### Frase 38
 
 **Japonés:** みなさんも、いつか雪を見るときは、ぜひ手紙を読むように、雪の結晶をよく見てみてください。
 
@@ -743,7 +769,7 @@ Exposición en japonés · Duración estimada: ~4-5 minutos (1247 moras)
 - 〜てみる: "intentar ~, probar a ~"
 - 〜てください: petición educada
 
-### Frase 38
+### Frase 39
 
 **Japonés:** ご清聴ありがとうございました。
 
@@ -767,25 +793,25 @@ Exposición en japonés · Duración estimada: ~4-5 minutos (1247 moras)
 
 みなさん、こんにちは。今日は、冬で私がいちばん好きなものについてお話しします。
 
-まず、冬は私のいちばん好きな季節ですが、実は寒いのは苦手です。しかも、本物の雪を一度も見たことがありません。それでも私が好きなのは、写真や映画で見る冬の景色が、まるで別の世界のように見えるからです。真っ白な景色ほど美しいものは、なかなかないと思います。
+まず、冬は私のいちばん好きな季節ですが、実は寒いのは苦手です。しかも、本物の雪を一度も見たことがありません。それでも私が好きなのは、写真や映画で見る冬の景色が、まるで別の世界のように見えるからです。真っ白な景色は、本当にきれいだと思います。
 
-そして、この美しい景色を作り出しているのは、ほかでもない「雪の結晶」です。
+そして、この景色を作っているのは、「雪の結晶」です。英語で言うと、スノーフレークです。
 
-雪を見たことはありませんが、雪の結晶には小さな思い出があります。子どものころ、私は工作が好きでした。その一つが、クリスマスに飾る雪の結晶を作ることでした。紙を中心から放射状に折って、ふちをはさみで切ると、毎回見とれてしまうような形ができました。まるでマンダラのようでした。
+雪を見たことはありませんが、雪の結晶には小さな思い出があります。子どものころ、私は工作が好きでした。その一つが、クリスマスに飾る雪の結晶を作ることでした。紙を何回も折って、まわりをはさみで切ると、毎回とてもきれいな形ができました。まるでマンダラのようでした。
 
-雪の結晶でいちばん心をひかれるのは、そのさまざまな形です。そして、その形ができるまでの過程も、とても面白いのです。
+雪の結晶でいちばん好きなのは、そのいろいろな形です。そして、その形ができるまでも、とても面白いのです。
 
-すべては雲の中から始まります。小さなちりの粒のまわりで、水が凍るところからです。水が凍るとき、水の分子は六角形に並びます。そのため、雪の結晶の多くは、六つの角や六本の枝を持った形をしています。
+すべては雲の中から始まります。小さなちりの粒のまわりで、水が凍るところからです。ちりは、家のほこりよりもずっと小さくて、目に見えないつぶです。水が凍るとき、水の分子は六角形に並びます。そのため、雪の結晶の多くは、六つの角や六本の枝を持った形をしています。
 
-その後、まわりの水蒸気が少しずつ結晶にくっついて氷になり、だんだん大きくなっていきます。そして十分に重くなると、雲から落ち始めます。
+その後、まわりの空気の中の水、水蒸気が、少しずつ結晶にくっついて氷になり、だんだん大きくなっていきます。そして十分に重くなると、雲から落ち始めます。
 
-落ちている間も、結晶は成長し続けます。気温や湿度のわずかな違いによって、一つ一つがまったく違う形になるのです。さらに、結晶どうしがくっついて、一つになることもあります。
+落ちている間も、結晶は大きくなり続けます。気温や空気の中の水の、少しの違いで、一つ一つがまったく違う形になるのです。さらに、結晶と結晶がくっついて、一つになることもあります。
 
-地面に落ちると、結晶は重なり合って、その美しい形は崩れてしまいます。それでも、結晶と結晶の間には、たくさんの空気が残ります。結晶そのものは透明ですが、光がその間で何度もはね返ることで、雪は白く見えるのです。そしてそれこそが、冬の景色をまるで別の世界のように見せているのです。
+地面に落ちると、結晶は重なって、そのきれいな形はこわれてしまいます。それでも、結晶と結晶の間には、たくさんの空気が残ります。結晶は、本当は透明です。でも、光が結晶と結晶の間で何回もはね返るので、雪は白く見えるのです。そしてそれこそが、冬の景色をまるで別の世界のように見せているのです。
 
-最後に、一人の日本人の科学者を紹介したいと思います。中谷宇吉郎という物理学者です。彼は1936年に、世界で初めて実験室で雪の結晶を作ることに成功しました。最初の結晶は、なんとウサギの毛の先にできたのです。そして、気温と水蒸気の量によって、結晶の形が決まることを明らかにしました。
+最後に、一人の日本人の科学者を紹介したいと思います。中谷宇吉郎という科学者です。彼は1936年に、実験で、世界で初めて雪の結晶を作りました。最初の結晶は、なんとウサギの毛の先にできたのです。そして、気温と空気の中の水の量で、結晶の形が変わることを見つけました。
 
-中谷博士は、「雪は天から送られた手紙である」という言葉を残しています。結晶の形を見れば、上空の様子がわかるからです。
+中谷博士は、「雪は天から送られた手紙である」という言葉を残しています。結晶の形を見ると、空の上がどんな天気か、わかるからです。
 
 私は、この言葉がとても好きです。寒いのは苦手ですが、いつか本物の雪を見に行って、空からの手紙を自分の目で読んでみたいです。みなさんも、いつか雪を見るときは、ぜひ手紙を読むように、雪の結晶をよく見てみてください。ご清聴ありがとうございました。
 
@@ -793,25 +819,25 @@ Exposición en japonés · Duración estimada: ~4-5 minutos (1247 moras)
 
 みなさん、こんにちは。きょうは、ふゆで わたしが いちばん すきな ものに ついて おはなしします。
 
-まず、ふゆは わたしの いちばん すきな きせつですが、じつは さむいのは にがてです。しかも、ほんものの ゆきを いちども みた ことが ありません。それでも わたしが すきなのは、しゃしんや えいがで みる ふゆの けしきが、まるで べつの せかいの ように みえる からです。まっしろな けしきほど うつくしい ものは、なかなか ないと おもいます。
+まず、ふゆは わたしの いちばん すきな きせつですが、じつは さむいのは にがてです。しかも、ほんものの ゆきを いちども みた ことが ありません。それでも わたしが すきなのは、しゃしんや えいがで みる ふゆの けしきが、まるで べつの せかいの ように みえる からです。まっしろな けしきは、ほんとうに きれいだと おもいます。
 
-そして、この うつくしい けしきを つくりだして いるのは、ほかでもない「ゆきの けっしょう」です。
+そして、この けしきを つくって いるのは、「ゆきの けっしょう」です。えいごで いうと、スノーフレークです。
 
-ゆきを みた ことは ありませんが、ゆきの けっしょうには ちいさな おもいでが あります。こどもの ころ、わたしは こうさくが すきでした。その ひとつが、クリスマスに かざる ゆきの けっしょうを つくる ことでした。かみを ちゅうしんから ほうしゃじょうに おって、ふちを はさみで きると、まいかい みとれて しまう ような かたちが できました。まるで マンダラの ようでした。
+ゆきを みた ことは ありませんが、ゆきの けっしょうには ちいさな おもいでが あります。こどもの ころ、わたしは こうさくが すきでした。その ひとつが、クリスマスに かざる ゆきの けっしょうを つくる ことでした。かみを なんかいも おって、まわりを はさみで きると、まいかい とても きれいな かたちが できました。まるで マンダラの ようでした。
 
-ゆきの けっしょうで いちばん こころを ひかれるのは、その さまざまな かたちです。そして、その かたちが できるまでの かていも、とても おもしろいのです。
+ゆきの けっしょうで いちばん すきなのは、その いろいろな かたちです。そして、その かたちが できるまでも、とても おもしろいのです。
 
-すべては くもの なかから はじまります。ちいさな ちりの つぶの まわりで、みずが こおる ところからです。みずが こおる とき、みずの ぶんしは ろっかくけいに ならびます。その ため、ゆきの けっしょうの おおくは、むっつの かどや ろっぽんの えだを もった かたちを しています。
+すべては くもの なかから はじまります。ちいさな ちりの つぶの まわりで、みずが こおる ところからです。ちりは、いえの ほこりよりも ずっと ちいさくて、めに みえない つぶです。みずが こおる とき、みずの ぶんしは ろっかくけいに ならびます。その ため、ゆきの けっしょうの おおくは、むっつの かどや ろっぽんの えだを もった かたちを しています。
 
-その あと、まわりの すいじょうきが すこしずつ けっしょうに くっついて こおりに なり、だんだん おおきく なって いきます。そして じゅうぶんに おもく なると、くもから おち はじめます。
+その あと、まわりの くうきの なかの みず、すいじょうきが、すこしずつ けっしょうに くっついて こおりに なり、だんだん おおきく なって いきます。そして じゅうぶんに おもく なると、くもから おち はじめます。
 
-おちて いる あいだも、けっしょうは せいちょうし つづけます。きおんや しつどの わずかな ちがいに よって、ひとつひとつが まったく ちがう かたちに なるのです。さらに、けっしょうどうしが くっついて、ひとつに なる ことも あります。
+おちて いる あいだも、けっしょうは おおきく なり つづけます。きおんや くうきの なかの みずの、すこしの ちがいで、ひとつひとつが まったく ちがう かたちに なるのです。さらに、けっしょうと けっしょうが くっついて、ひとつに なる ことも あります。
 
-じめんに おちると、けっしょうは かさなりあって、その うつくしい かたちは くずれて しまいます。それでも、けっしょうと けっしょうの あいだには、たくさんの くうきが のこります。けっしょう そのものは とうめいですが、ひかりが その あいだで なんども はねかえる ことで、ゆきは しろく みえるのです。そして それこそが、ふゆの けしきを まるで べつの せかいの ように みせて いるのです。
+じめんに おちると、けっしょうは かさなって、その きれいな かたちは こわれて しまいます。それでも、けっしょうと けっしょうの あいだには、たくさんの くうきが のこります。けっしょうは、ほんとうは とうめいです。でも、ひかりが けっしょうと けっしょうの あいだで なんかいも はねかえるので、ゆきは しろく みえるのです。そして それこそが、ふゆの けしきを まるで べつの せかいの ように みせて いるのです。
 
-さいごに、ひとりの にほんじんの かがくしゃを しょうかい したいと おもいます。なかや うきちろうと いう ぶつりがくしゃです。かれは せんきゅうひゃく さんじゅうろくねんに、せかいで はじめて じっけんしつで ゆきの けっしょうを つくる ことに せいこう しました。さいしょの けっしょうは、なんと ウサギの けの さきに できたのです。そして、きおんと すいじょうきの りょうに よって、けっしょうの かたちが きまる ことを あきらかに しました。
+さいごに、ひとりの にほんじんの かがくしゃを しょうかい したいと おもいます。なかや うきちろうと いう かがくしゃです。かれは せんきゅうひゃく さんじゅうろくねんに、じっけんで、せかいで はじめて ゆきの けっしょうを つくりました。さいしょの けっしょうは、なんと ウサギの けの さきに できたのです。そして、きおんと くうきの なかの みずの りょうで、けっしょうの かたちが かわる ことを みつけました。
 
-なかや はかせは、「ゆきは てんから おくられた てがみで ある」と いう ことばを のこして います。けっしょうの かたちを みれば、じょうくうの ようすが わかる からです。
+なかや はかせは、「ゆきは てんから おくられた てがみで ある」と いう ことばを のこして います。けっしょうの かたちを みると、そらの うえが どんな てんきか、わかる からです。
 
 わたしは、この ことばが とても すきです。さむいのは にがてですが、いつか ほんものの ゆきを みに いって、そらからの てがみを じぶんの めで よんで みたいです。みなさんも、いつか ゆきを みる ときは、ぜひ てがみを よむ ように、ゆきの けっしょうを よく みて みて ください。ごせいちょう ありがとう ございました。
 
@@ -819,24 +845,24 @@ Exposición en japonés · Duración estimada: ~4-5 minutos (1247 moras)
 
 Buenas tardes a todos. Hoy les hablaré sobre lo que más me gusta del invierno.
 
-Para empezar, aunque el invierno es mi estación favorita, la verdad es que no me va bien el frío. Y encima, nunca he visto nieve de verdad. Aun así me gusta, porque el paisaje de invierno que veo en fotos y películas parece de otro mundo. Creo que hay pocas cosas tan hermosas como un paisaje completamente blanco.
+Para empezar, aunque el invierno es mi estación favorita, la verdad es que no me va bien el frío. Y encima, nunca he visto nieve de verdad. Aun así me gusta, porque el paisaje de invierno que veo en fotos y películas parece de otro mundo. Creo que un paisaje completamente blanco es realmente hermoso.
 
-Y lo que crea este hermoso paisaje no es nada más ni nada menos que los copos de nieve.
+Y lo que crea este paisaje son los "cristales de nieve". Dicho en inglés: snowflakes.
 
-Nunca he visto la nieve, pero tengo un pequeño recuerdo con los copos de nieve. Cuando era niño, me gustaba hacer manualidades. Una de ellas era hacer copos de nieve para decorar en Navidad. Al doblar una hoja radialmente desde el centro y cortar los bordes con tijeras, siempre salían formas fascinantes. Eran igualitos a un mandala.
+Nunca he visto la nieve, pero tengo un pequeño recuerdo con los copos de nieve. Cuando era niño, me gustaba hacer manualidades. Una de ellas era hacer copos de nieve para decorar en Navidad. Al doblar el papel varias veces y cortar los bordes con tijeras, cada vez salía una forma muy bonita. Eran igualitos a un mandala.
 
-Lo que más me llama la atención de los copos de nieve son sus diversas formas. Y el proceso hasta que se forman también es muy interesante.
+Lo que más me gusta de los copos de nieve son sus diferentes formas. Y cómo llega a formarse también es muy interesante.
 
-Todo comienza en las nubes, desde el momento en que el agua se congela alrededor de una pequeña partícula de polvo. Cuando el agua se congela, sus moléculas se ordenan de forma hexagonal. Por eso, la mayoría de los copos tienen seis puntas o seis ramas.
+Todo comienza en las nubes. Desde el momento en que el agua se congela alrededor de una pequeña partícula de polvo. La ちり (chiri) es mucho más pequeña que el polvo de la casa (ほこり): son partículas que no se ven a simple vista. Cuando el agua se congela, sus moléculas se ordenan de forma hexagonal. Por eso, la mayoría de los copos tienen seis puntas o seis ramas.
 
-Luego, el vapor de agua de alrededor se va pegando poco a poco al cristal y se vuelve hielo, y este se hace cada vez más grande. Y cuando se vuelve lo bastante pesado, empieza a caer de las nubes.
+Luego, el agua que hay en el aire, el vapor de agua, se va pegando poco a poco al cristal, se vuelve hielo, y este se hace cada vez más grande. Y cuando se vuelve lo bastante pesado, empieza a caer de las nubes.
 
-Mientras cae, el cristal sigue creciendo. Por las pequeñas diferencias de temperatura y humedad, cada uno termina con una forma completamente distinta. Además, los cristales pueden unirse entre sí y volverse uno solo.
+Mientras cae, el cristal sigue creciendo. Por pequeñas diferencias en la temperatura y en el agua del aire, cada uno termina con una forma completamente distinta. Además, a veces un cristal se pega con otro y se vuelven uno solo.
 
-Cuando llegan al suelo, los cristales se amontonan y pierden su hermosa forma. Aun así, entre cristal y cristal queda mucho aire. Los cristales en sí son transparentes, pero como la luz rebota muchas veces entre ellos, la nieve se ve blanca. Y precisamente eso es lo que hace que el paisaje de invierno parezca de otro mundo.
+Cuando llegan al suelo, los cristales se amontonan y su forma bonita se rompe. Aun así, entre cristal y cristal queda mucho aire. En realidad, los cristales son transparentes. Pero como la luz rebota muchas veces entre ellos, la nieve se ve blanca. Y precisamente eso es lo que hace que el paisaje de invierno parezca de otro mundo.
 
-Para terminar, quisiera presentarles a un científico japonés: un físico llamado Ukichiro Nakaya. En 1936, fue el primero en el mundo en crear copos de nieve en un laboratorio. Y ese primer cristal, aunque no lo crean, se formó en la punta de un pelo de conejo. Y demostró que la forma del cristal depende de la temperatura y de la cantidad de vapor de agua.
+Para terminar, quisiera presentarles a un científico japonés. Es un científico llamado Ukichiro Nakaya. En 1936, con un experimento, fue el primero en el mundo en crear un cristal de nieve. Y ese primer cristal, aunque no lo crean, se formó en la punta de un pelo de conejo. Y descubrió que la forma del cristal cambia según la temperatura y la cantidad de agua en el aire.
 
-El Dr. Nakaya dejó la frase: "La nieve es una carta enviada desde el cielo". Porque si miras la forma del cristal, puedes saber cómo estaba el cielo allá arriba.
+El Dr. Nakaya dejó la frase: "La nieve es una carta enviada desde el cielo". Porque al mirar la forma del cristal, se puede saber qué tiempo hace allá arriba en el cielo.
 
 Esta frase me gusta mucho. Aunque no me va bien el frío, algún día quiero ir a ver nieve de verdad y leer con mis propios ojos esas cartas del cielo. Ustedes también, el día que vean nieve, por favor miren bien los copos, como si leyeran una carta. Muchas gracias por su atención.
