@@ -1,0 +1,92 @@
+<script setup lang="ts">
+// Paisaje nocturno de invierno, sin copos (todavía no hay spoiler).
+const stars = Array.from({ length: 70 }, (_, i) => ({
+  x: (i * 137.5) % 900,
+  y: ((i * 61.7) % 190) + 6,
+  r: 0.5 + ((i * 7) % 10) / 12,
+  d: (i * 0.37) % 4,
+}))
+// montañas: [crestas, color arriba, color abajo]
+const ridges = [
+  'M0,250 L70,215 L120,228 L190,150 L240,185 L300,140 L360,195 L420,168 L480,110 L540,170 L600,150 L660,190 L730,128 L800,175 L860,160 L900,180',
+  'M0,300 L90,250 L150,268 L230,215 L300,262 L380,228 L450,270 L540,222 L620,262 L700,232 L780,272 L860,240 L900,256',
+  'M0,345 L120,312 L230,330 L340,300 L450,332 L560,308 L680,338 L790,315 L900,330',
+]
+const close = (d: string) => `${d} L900,420 L0,420 Z`
+</script>
+
+<template>
+  <svg viewBox="0 0 900 420" class="land" preserveAspectRatio="xMidYMid slice">
+    <defs>
+      <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stop-color="#0a1330" />
+        <stop offset="100%" stop-color="#1b2f5e" />
+      </linearGradient>
+      <linearGradient id="m0" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stop-color="#c9d9ec" />
+        <stop offset="35%" stop-color="#5d76a3" />
+        <stop offset="100%" stop-color="#1d2f5a" />
+      </linearGradient>
+      <linearGradient id="m1" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stop-color="#e3edf8" />
+        <stop offset="30%" stop-color="#7f97c0" />
+        <stop offset="100%" stop-color="#26396a" />
+      </linearGradient>
+      <linearGradient id="m2" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stop-color="#ffffff" />
+        <stop offset="60%" stop-color="#dfe9f5" />
+        <stop offset="100%" stop-color="#b8cbe4" />
+      </linearGradient>
+      <radialGradient id="moonglow">
+        <stop offset="0%" stop-color="#fff6df" stop-opacity=".55" />
+        <stop offset="100%" stop-color="#fff6df" stop-opacity="0" />
+      </radialGradient>
+      <linearGradient id="mist" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stop-color="#dfe9f7" stop-opacity="0" />
+        <stop offset="50%" stop-color="#dfe9f7" stop-opacity=".22" />
+        <stop offset="100%" stop-color="#dfe9f7" stop-opacity="0" />
+      </linearGradient>
+      <mask id="crescent">
+        <circle cx="720" cy="86" r="30" fill="white" />
+        <circle cx="733" cy="78" r="27" fill="black" />
+      </mask>
+    </defs>
+
+    <rect width="900" height="420" fill="url(#sky)" />
+    <g class="l l0">
+      <circle v-for="(s, i) in stars" :key="i" :cx="s.x" :cy="s.y" :r="s.r" class="star" :style="{ animationDelay: `${s.d}s` }" />
+      <circle cx="720" cy="86" r="110" fill="url(#moonglow)" />
+      <rect x="680" y="50" width="80" height="80" fill="#fff6df" mask="url(#crescent)" />
+    </g>
+
+    <g class="l l1">
+      <path :d="close(ridges[0])" fill="url(#m0)" />
+      <path :d="ridges[0]" class="ridge" />
+    </g>
+    <rect x="0" y="200" width="900" height="80" fill="url(#mist)" class="l l1 mist" />
+    <g class="l l2">
+      <path :d="close(ridges[1])" fill="url(#m1)" />
+      <path :d="ridges[1]" class="ridge" />
+    </g>
+    <g class="l l3">
+      <path :d="close(ridges[2])" fill="url(#m2)" />
+      <path :d="ridges[2]" class="ridge strong" />
+    </g>
+  </svg>
+</template>
+
+<style scoped>
+.land { width: 100%; height: 100%; border-radius: 4px; }
+.ridge { fill: none; stroke: rgba(255,255,255,.75); stroke-width: 1; stroke-linejoin: round; }
+.ridge.strong { stroke: rgba(255,255,255,.95); }
+.star { fill: #fff; animation: twinkle 4s ease-in-out infinite alternate; }
+@keyframes twinkle { from { opacity: .2; } to { opacity: .9; } }
+.l { opacity: 0; transform: translateY(24px); animation: up 1.6s cubic-bezier(.2,.8,.2,1) forwards; }
+.l0 { animation-delay: .1s; }
+.l1 { animation-delay: .4s; }
+.l2 { animation-delay: .7s; }
+.l3 { animation-delay: 1s; }
+.mist { animation: up 1.6s .4s cubic-bezier(.2,.8,.2,1) forwards, drift 14s 2s ease-in-out infinite alternate; }
+@keyframes up { to { opacity: 1; transform: translateY(0); } }
+@keyframes drift { from { transform: translateX(0); } to { transform: translateX(-40px); } }
+</style>

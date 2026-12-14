@@ -1,0 +1,6 @@
+# dependencias y compilados de Slidev
+node_modules/
+slides/dist/
+slides/.slidev/
+*.log
+.DS_Store

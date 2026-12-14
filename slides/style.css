@@ -1,0 +1,99 @@
+@import '@fontsource/zen-kaku-gothic-new/300.css';
+@import '@fontsource/zen-kaku-gothic-new/400.css';
+@import '@fontsource/zen-kaku-gothic-new/500.css';
+@import '@fontsource/shippori-mincho/500.css';
+@import '@fontsource/shippori-mincho/700.css';
+
+:root {
+  --night: #0b1430;
+  --deep: #13214a;
+  --ice: #cfe3f5;
+  --frost: #f1f7fd;
+  --gold: #e6cf9a;
+  --dim: #8ea3c4;
+  --line: rgba(207, 227, 245, 0.35);
+  --slidev-transition-duration: 1s;
+}
+
+/* El fondo vive en el contenedor, no en cada diapositiva:
+   así el fundido entre diapositivas nunca muestra negro/gris. */
+.slidev-slide-content {
+  background:
+    radial-gradient(120% 90% at 50% -10%, #1b2c58 0%, var(--night) 62%) !important;
+}
+
+.slidev-layout {
+  font-family: 'Zen Kaku Gothic New', sans-serif;
+  font-weight: 300;
+  color: var(--frost);
+  background: transparent !important;
+  padding: 2.4rem 3.2rem;
+}
+
+.slidev-layout h1,
+.mincho {
+  font-family: 'Shippori Mincho', serif;
+}
+.slidev-layout h1 {
+  font-weight: 500;
+  font-size: 2.6rem;
+  letter-spacing: 0.18em;
+  line-height: 1.3;
+  margin-bottom: 0.4rem;
+}
+
+.muted { color: var(--dim); }
+
+/* palabra clave: sin cápsula, solo una línea fina */
+.kw {
+  display: inline-block;
+  font-family: 'Shippori Mincho', serif;
+  letter-spacing: 0.18em;
+  padding-bottom: 0.15em;
+  border-bottom: 1px solid var(--gold);
+}
+
+/* ---------- Transición "wind": la diapositiva se disuelve suavemente ---------- */
+.wind-enter-active,
+.wind-leave-active {
+  transition:
+    opacity 1.1s cubic-bezier(.4, 0, .2, 1),
+    filter 1.2s cubic-bezier(.4, 0, .2, 1),
+    transform 1.6s cubic-bezier(.2, .6, .2, 1);
+}
+.wind-leave-active { transition-delay: 0.1s; }
+.wind-enter-active { transition-delay: 0.7s; }
+
+.wind-leave-to {
+  opacity: 0;
+  filter: blur(6px);
+  transform: translateX(2.5%);
+}
+.slidev-nav-go-backward .wind-leave-to { transform: translateX(-2.5%); }
+.wind-enter-from {
+  opacity: 0;
+  filter: blur(8px);
+  transform: translateX(-2%);
+}
+.slidev-nav-go-backward .wind-enter-from { transform: translateX(2%); }
+
+/* ---------- Transición plana (antes de revelar los copos) ---------- */
+.flat-enter-active, .flat-leave-active {
+  transition: opacity 0.7s ease, transform 0.9s cubic-bezier(.3, .7, .3, 1);
+}
+.flat-leave-active { transition-duration: 0.5s; }
+.flat-enter-active { transition-delay: 0.4s; }
+.flat-enter-from { opacity: 0; transform: translateY(14px); }
+.flat-leave-to { opacity: 0; }
+
+/* v-click suave */
+.slidev-vclick-target { transition: opacity 0.8s ease, transform 0.8s ease, filter 0.8s ease; }
+.slidev-vclick-hidden { opacity: 0 !important; transform: translateY(8px); filter: blur(4px); }
+
+/* Las animaciones de entrada empiezan cuando la diapositiva se vuelve activa
+   (Slidev precarga las diapositivas y sin esto ya habrían terminado). */
+#slideshow .slidev-page:not(.slidev-page-active) *,
+#slideshow .slidev-page:not(.slidev-page-active) *::before,
+#slideshow .slidev-page:not(.slidev-page-active) *::after {
+  animation-play-state: paused !important;
+}
