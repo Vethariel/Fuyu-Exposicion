@@ -13,6 +13,33 @@ const ridges = [
   'M0,345 L120,312 L230,330 L340,300 L450,332 L560,308 L680,338 L790,315 L900,330',
 ]
 const close = (d: string) => `${d} L900,420 L0,420 Z`
+
+defineProps<{ sparkle?: boolean }>()
+
+// altura de una cresta en x (interpolación lineal entre sus puntos)
+const pts = (d: string) => [...d.matchAll(/(\d+),(\d+)/g)].map(m => [+m[1], +m[2]])
+function ridgeY(d: string, x: number) {
+  const p = pts(d)
+  for (let i = 1; i < p.length; i++) {
+    if (x <= p[i][0]) {
+      const k = (x - p[i - 1][0]) / (p[i][0] - p[i - 1][0])
+      return p[i - 1][1] + (p[i][1] - p[i - 1][1]) * k
+    }
+  }
+  return p[p.length - 1][1]
+}
+const rnd = (i: number, k: number) => { const s = Math.sin(i * 12.9898 + k * 78.233) * 43758.5453; return s - Math.floor(s) }
+// destellos: muchos en la nieve del frente, algunos en las cumbres
+const sparks = [
+  ...Array.from({ length: 46 }, (_, i) => {
+    const x = 10 + rnd(i, 1) * 880
+    const top = ridgeY(ridges[2], x)
+    return { x, y: top + 6 + rnd(i, 2) ** 1.4 * (405 - top), s: 4.5 + rnd(i, 3) * 7 }
+  }),
+  ...pts(ridges[1]).filter((p, i, a) => i > 0 && i < a.length - 1 && p[1] < a[i - 1][1] && p[1] < a[i + 1][1])
+    .flatMap(([x, y], j) => [0, 1].map(k => ({ x: x + (k ? 14 : -10) + rnd(j, k) * 6, y: y + 8 + k * 10, s: 2.5 + rnd(j, 5 + k) * 3 }))),
+].map((s, i) => ({ ...s, dur: 2.2 + rnd(i, 7) * 1.8, delay: rnd(i, 8) * 2.4 }))
+const star4 = (s: number) => `M0,${-s} L${s * 0.22},${-s * 0.22} L${s},0 L${s * 0.22},${s * 0.22} L0,${s} L${-s * 0.22},${s * 0.22} L${-s},0 L${-s * 0.22},${-s * 0.22} Z`
 </script>
 
 <template>
@@ -46,6 +73,14 @@ const close = (d: string) => `${d} L900,420 L0,420 Z`
         <stop offset="50%" stop-color="#dfe9f7" stop-opacity=".22" />
         <stop offset="100%" stop-color="#dfe9f7" stop-opacity="0" />
       </linearGradient>
+      <clipPath id="snowclip">
+        <path :d="close(ridges[2])" />
+      </clipPath>
+      <linearGradient id="sweep" x1="0" y1="0" x2="1" y2="0">
+        <stop offset="0%" stop-color="#ffffff" stop-opacity="0" />
+        <stop offset="50%" stop-color="#ffffff" stop-opacity=".85" />
+        <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+      </linearGradient>
       <mask id="crescent">
         <circle cx="720" cy="86" r="30" fill="white" />
         <circle cx="733" cy="78" r="27" fill="black" />
@@ -72,6 +107,20 @@ const close = (d: string) => `${d} L900,420 L0,420 Z`
       <path :d="close(ridges[2])" fill="url(#m2)" />
       <path :d="ridges[2]" class="ridge strong" />
     </g>
+
+    <!-- 真っ白: la nieve brilla -->
+    <g :class="{ on: sparkle }" class="shine">
+      <g clip-path="url(#snowclip)">
+        <rect x="0" y="280" width="900" height="140" fill="#ffffff" class="glow" />
+        <rect x="-260" y="280" width="220" height="140" fill="url(#sweep)" class="sweep" />
+      </g>
+      <g v-for="(s, i) in sparks" :key="i" :transform="`translate(${s.x.toFixed(1)} ${s.y.toFixed(1)})`">
+        <g class="spark" :style="{ animationDuration: `${s.dur}s`, animationDelay: `${s.delay}s` }">
+          <path :d="star4(s.s)" />
+          <circle :r="s.s * 0.18" />
+        </g>
+      </g>
+    </g>
   </svg>
 </template>
 
@@ -88,5 +137,23 @@ const close = (d: string) => `${d} L900,420 L0,420 Z`
 .l3 { animation-delay: 1s; }
 .mist { animation: up 1.6s .4s cubic-bezier(.2,.8,.2,1) forwards, drift 14s 2s ease-in-out infinite alternate; }
 @keyframes up { to { opacity: 1; transform: translateY(0); } }
+/* destellos de 真っ白 */
+.shine .glow { opacity: 0; transition: opacity 1.6s ease; }
+.shine.on .glow { opacity: .14; }
+.shine .sweep { opacity: 0; }
+.shine.on .sweep { animation: sweep 2.6s .2s cubic-bezier(.4,0,.2,1) forwards; }
+@keyframes sweep {
+  0% { opacity: 1; transform: translateX(0) skewX(-20deg); }
+  100% { opacity: 1; transform: translateX(1200px) skewX(-20deg); }
+}
+.spark { opacity: 0; transform-box: fill-box; transform-origin: center; filter: drop-shadow(0 0 1.5px rgba(80,120,190,.9)) drop-shadow(0 0 5px rgba(255,255,255,1)); }
+.spark path { fill: #ffffff; }
+.spark circle { fill: #fff8e3; }
+.shine.on .spark { animation-name: glint; animation-timing-function: ease-in-out; animation-iteration-count: infinite; }
+@keyframes glint {
+  0%, 100% { opacity: 0; transform: scale(0) rotate(0deg); }
+  45% { opacity: 1; transform: scale(1) rotate(30deg); }
+  60% { opacity: .9; transform: scale(.8) rotate(40deg); }
+}
 @keyframes drift { from { transform: translateX(0); } to { transform: translateX(-40px); } }
 </style>

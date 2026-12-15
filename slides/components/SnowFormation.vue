@@ -1,11 +1,44 @@
 <script setup lang="ts">
-// Formación de un copo, paso a paso con los clics (frases 15–23).
+// Formación de un copo, paso a paso con los clics (frases 15–25).
 import { useSlideContext } from '@slidev/client'
 import { computed, onBeforeUnmount, onMounted, ref, watch } from 'vue'
 import Flake from './Flake.vue'
 
 const { $clicks } = useSlideContext()
-const step = computed(() => $clicks.value)
+// Clics: 0 雲 · 1 ちり · 2 ほこり/ちり (frase 17) · 3 六角形 · 4 枝 · 5 水蒸気 · 6 落ちる
+//        7 大きく (frase 22) · 8 違う形 (frase 23) · 9 一つに
+// `step` conserva la numeración original de la escena; los clics 2 y 8 son "insertos".
+const raw = computed(() => $clicks.value)
+const compare = computed(() => raw.value === 2)
+const variety = computed(() => raw.value === 8)
+const step = computed(() => {
+  const r = raw.value
+  if (r <= 1) return r
+  if (r === 2) return 1
+  if (r <= 7) return r - 1
+  if (r === 8) return 6
+  return r - 2
+})
+
+// frase 23: al caer por capas de aire distintas, la forma cambia
+const variants = [
+  { kind: 'plate', seed: 3, t: '−2℃', h: '湿度 低' },
+  { kind: 'needle', seed: 5, t: '−6℃', h: '湿度 高' },
+  { kind: 'sector', seed: 7, t: '−12℃', h: '湿度 中' },
+  { kind: 'dendrite', seed: 11, t: '−15℃', h: '湿度 高' },
+  { kind: 'stellarPlate', seed: 9, t: '−18℃', h: '湿度 低' },
+  { kind: 'column', seed: 4, t: '−25℃', h: '湿度 低' },
+] as const
+const vi = ref(0)
+let vtimer: ReturnType<typeof setInterval> | undefined
+watch(variety, (on) => {
+  clearInterval(vtimer)
+  vi.value = 0
+  if (on)
+    vtimer = setInterval(() => (vi.value = (vi.value + 1) % variants.length), 1700)
+}, { immediate: true })
+onBeforeUnmount(() => clearInterval(vtimer))
+const cur = computed(() => variants[vi.value])
 
 // valores animados
 const g = ref(0)
@@ -21,6 +54,8 @@ const target = computed(() => {
 })
 
 let raf = 0
+let mergeAt = 0
+watch(() => step.value >= 7, (on) => { if (on) mergeAt = performance.now() })
 let last = 0
 function tick(now: number) {
   const dt = Math.min(0.05, (now - last) / 1000)
@@ -29,7 +64,9 @@ function tick(now: number) {
   const sp = step.value === 4 || step.value === 6 ? 0.55 : 1.6
   g.value += (tg.g - g.value) * Math.min(1, dt * sp)
   fall.value += (tg.fall - fall.value) * Math.min(1, dt * 1.4)
-  merge.value += (tg.merge - merge.value) * Math.min(1, dt * 1.2)
+  // el segundo copo espera a que el principal termine de entrar
+  if (tg.merge === 0 || now - mergeAt > 900)
+    merge.value += (tg.merge - merge.value) * Math.min(1, dt * 1.2)
   raf = requestAnimationFrame(tick)
 }
 onMounted(() => {
@@ -45,7 +82,14 @@ watch(step, (n, o) => {
 })
 
 const captions = ['雲', 'ちり', '六角形', '六本の枝', '水蒸気', '落ちる', '大きく', '一つに']
-const cap = computed(() => captions[Math.min(step.value, captions.length - 1)])
+const cap = computed(() => compare.value ? '目に見えない' : variety.value ? '違う形' : captions[Math.min(step.value, captions.length - 1)])
+
+// pelusa de ほこり: fibras enredadas
+const fibers = Array.from({ length: 16 }, (_, i) => {
+  const h = (k: number) => { const s = Math.sin(i * 91.7 + k * 47.3) * 43758.5453; return s - Math.floor(s) }
+  const pt = (k: number) => { const a = h(k) * Math.PI * 2; const d = 8 + h(k + 10) * 34; return `${(Math.cos(a) * d).toFixed(1)},${(Math.sin(a) * d).toFixed(1)}` }
+  return `M${pt(1)} C${pt(2)} ${pt(3)} ${pt(4)}`
+})
 
 // nube hecha de micro-gotitas
 const lobes = [[450, 215, 300, 95], [310, 180, 140, 80], [600, 182, 160, 85], [460, 145, 140, 75]]
@@ -103,10 +147,11 @@ const bands = [
           <stop offset="100%" stop-color="#a9d4f5" />
         </radialGradient>
       </defs>
+      <g class="scene-g" :class="{ dim: compare }">
 
       <!-- capas de la atmósfera: líneas finas que suben mientras cae -->
-      <g :style="{ opacity: step >= 6 ? 1 : 0, transition: 'opacity 1.2s' }">
-        <g class="bands">
+      <g :style="{ opacity: raw >= 8 ? 1 : 0, transition: 'opacity 1.2s' }">
+        <g class="bands" :class="{ quiet: variety }">
           <g v-for="(b, i) in [...bands, ...bands]" :key="i" :transform="`translate(0 ${i * 140})`">
             <line x1="20" y1="0" x2="880" y2="0" class="band-line" />
             <text x="24" y="26" class="band-t">{{ b.t }}</text>
@@ -149,13 +194,18 @@ const bands = [
         <g :transform="`rotate(${fall * 25})`">
           <foreignObject x="-150" y="-150" width="300" height="300">
             <div class="fo">
-              <Flake v-if="g > 0.01" kind="dendrite" :seed="11" :g="g" :size="300" />
+              <!-- un solo lugar para el copo: al cambiar, el anterior sale y el nuevo entra -->
+              <Transition name="morph" mode="out-in">
+                <Flake v-if="variety" :key="`v${vi}`" :kind="cur.kind" :seed="cur.seed" :size="300" />
+                <Flake v-else-if="g > 0.01" key="main" kind="dendrite" :seed="11" :g="g" :size="300" />
+              </Transition>
             </div>
           </foreignObject>
         </g>
 
         <!-- segundo copo que se une -->
-        <g v-if="step >= 7" :transform="`translate(${(1 - merge) * 320 + 95} ${(1 - merge) * -160 + 55}) rotate(${merge * 40})`">
+        <g v-if="step >= 7" :transform="`translate(${(1 - merge) * 240 + 95} ${(1 - merge) * -120 + 55}) rotate(${merge * 40})`"
+           :style="{ opacity: Math.min(1, merge * 2) }">
           <foreignObject x="-80" y="-80" width="160" height="160">
             <div class="fo">
               <Flake kind="sector" :seed="5" :size="160" />
@@ -183,11 +233,41 @@ const bands = [
       </g>
       <line x1="470" y1="205" x2="652" y2="150" stroke="rgba(230,207,154,.5)" stroke-width="1"
             :style="{ opacity: step === 2 ? 1 : 0, transition: 'opacity 1s' }" />
+        <!-- condiciones del aire en ese momento (frase 23) -->
+        <g class="reading" :class="{ on: variety }" transform="translate(640 205)">
+          <line x1="-20" y1="-8" x2="0" y2="-8" class="reading-line" />
+          <Transition name="morph-t" mode="out-in">
+            <g :key="vi">
+              <text x="10" y="0" class="reading-t">{{ cur.t }}</text>
+              <text x="10" y="26" class="reading-h">{{ cur.h }}</text>
+            </g>
+          </Transition>
+        </g>
+      </g>
+
+      <!-- frase 17: ほこり (se ve) frente a ちり (no se ve) -->
+      <g class="compare" :class="{ on: compare }">
+        <g transform="translate(290 200)">
+          <circle r="96" class="cmp-ring" />
+          <g class="fluff">
+            <path v-for="(d, i) in fibers" :key="i" :d="d" pathLength="1" :style="{ animationDelay: `${0.3 + i * 0.05}s` }" />
+          </g>
+          <text y="140" text-anchor="middle" class="cmp-label">ほこり</text>
+        </g>
+        <text x="450" y="212" text-anchor="middle" class="cmp-vs">≫</text>
+        <g transform="translate(610 200)">
+          <circle r="96" class="cmp-ring lens" />
+          <line x1="68" y1="68" x2="112" y2="112" class="cmp-handle" />
+          <circle r="2.2" fill="#e6cf9a" class="speck" />
+          <circle r="10" class="dust-ring" />
+          <text y="140" text-anchor="middle" class="cmp-label">ちり</text>
+        </g>
+      </g>
     </svg>
 
     <div class="caption">
       <Transition name="cap" mode="out-in">
-        <span :key="step" class="kw">{{ cap }}</span>
+        <span :key="raw" class="kw">{{ cap }}</span>
       </Transition>
     </div>
   </div>
@@ -217,6 +297,8 @@ const bands = [
 @keyframes speed { from { transform: translateY(460px); } to { transform: translateY(-80px); } }
 .bands { animation: bands 9s linear infinite; }
 @keyframes bands { from { transform: translateY(0); } to { transform: translateY(-560px); } }
+.bands text { transition: opacity .6s ease; }
+.bands.quiet text { opacity: 0; }
 .band-line { stroke: rgba(207,227,245,.22); stroke-width: 1; }
 .band-t { fill: #e6cf9a; font-size: 15px; font-family: 'Shippori Mincho', serif; letter-spacing: .08em; }
 .band-h { fill: #8ea3c4; font-size: 13px; letter-spacing: .1em; }
@@ -224,6 +306,28 @@ const bands = [
 @keyframes breathe { from { transform: translate(-6px, 2px); } to { transform: translate(6px, -3px); } }
 .dust-ring { fill: none; stroke: #e6cf9a; stroke-width: .8; opacity: .7; animation: pulse 2.4s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
 @keyframes pulse { 0%, 100% { transform: scale(.7); opacity: .8; } 50% { transform: scale(1.4); opacity: .1; } }
+.morph-enter-active, .morph-leave-active { transition: opacity .45s ease, transform .45s ease, filter .45s ease; }
+.morph-enter-from { opacity: 0; transform: scale(.8) rotate(-20deg); filter: blur(4px); }
+.morph-leave-to { opacity: 0; transform: scale(1.1) rotate(20deg); filter: blur(4px); }
+.morph-t-enter-active, .morph-t-leave-active { transition: opacity .45s ease; }
+.morph-t-enter-from, .morph-t-leave-to { opacity: 0; }
+.reading { opacity: 0; transition: opacity .8s ease; }
+.reading.on { opacity: 1; }
+.reading-line { stroke: #e6cf9a; stroke-width: 1; }
+.reading-t { fill: #e6cf9a; font-family: 'Shippori Mincho', serif; font-size: 26px; letter-spacing: .06em; }
+.reading-h { fill: #cfe3f5; font-size: 15px; letter-spacing: .2em; }
+.compare { opacity: 0; transition: opacity .9s ease; pointer-events: none; }
+.compare.on { opacity: 1; }
+.scene-g { transition: opacity .9s ease; }
+.scene-g.dim { opacity: .1; }
+.cmp-ring { fill: rgba(11,20,48,.6); stroke: rgba(207,227,245,.6); stroke-width: 1; }
+.cmp-ring.lens { stroke: rgba(230,207,154,.7); }
+.cmp-handle { stroke: rgba(230,207,154,.7); stroke-width: 2; stroke-linecap: round; }
+.fluff path { fill: none; stroke: rgba(225,215,200,.85); stroke-width: 1.1; stroke-linecap: round; stroke-dasharray: 1; stroke-dashoffset: 1; }
+.compare.on .fluff path { animation: fiber .9s ease-out forwards; }
+@keyframes fiber { to { stroke-dashoffset: 0; } }
+.cmp-label { fill: #f1f7fd; font-family: 'Shippori Mincho', serif; font-size: 22px; letter-spacing: .25em; }
+.cmp-vs { fill: #e6cf9a; font-family: 'Shippori Mincho', serif; font-size: 34px; }
 .lattice line { stroke: rgba(207,227,245,.45); stroke-width: .8; }
 .lattice { opacity: 0; transition: opacity 1s 1.6s; }
 .lattice.on { opacity: 1; }

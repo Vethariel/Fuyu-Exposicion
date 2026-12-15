@@ -56,7 +56,7 @@ clicks: 2
       </svg>
       <div class="word">好き</div>
     </div>
-    <div class="item" :class="{ hidden: $clicks < 1 }">
+    <div class="item" :class="{ off: $clicks < 1 }">
       <svg viewBox="-60 -60 120 120" class="ico">
         <circle r="56" class="ring" />
         <rect x="-5" y="-32" width="10" height="44" rx="5" class="stroke" />
@@ -67,7 +67,7 @@ clicks: 2
       </svg>
       <div class="word">苦手</div>
     </div>
-    <div class="item" :class="{ hidden: $clicks < 2 }">
+    <div class="item" :class="{ off: $clicks < 2 }">
       <svg viewBox="-60 -60 120 120" class="ico">
         <circle r="56" class="ring" />
         <path d="M-32,0 Q0,-26 32,0 Q0,26 -32,0 Z" class="stroke" />
@@ -82,8 +82,8 @@ clicks: 2
 
 <style>
 .trio { display: flex; gap: 90px; }
-.item { text-align: center; transition: all 1s cubic-bezier(.2,.8,.2,1); }
-.item.hidden { opacity: 0; transform: translateY(14px); filter: blur(4px); }
+.item { text-align: center; transition: opacity 0.7s ease, transform 0.9s cubic-bezier(.3,.7,.3,1); }
+.item.off { opacity: 0; transform: translateY(14px); }
 .ico { width: 150px; height: 150px; overflow: visible; filter: drop-shadow(0 0 6px rgba(190,220,250,.35)); }
 .ico .ring { fill: none; stroke: rgba(207,227,245,.6); stroke-width: .8; }
 .ico .stroke { fill: none; stroke: #f1f7fd; stroke-width: 1.2; }
@@ -111,7 +111,7 @@ transition: wind
 ---
 
 <div class="absolute inset-0">
-  <FlatLandscape />
+  <FlatLandscape :sparkle="$clicks >= 1" />
   <div class="land-text">
     <div class="big mincho">別の世界</div>
     <div v-click class="small mincho">真っ白</div>
@@ -136,7 +136,7 @@ transition: wind
 -->
 
 ---
-transition: wind
+transition: soft
 ---
 
 <div class="h-full flex items-center justify-center gap-20">
@@ -159,18 +159,37 @@ transition: wind
 -->
 
 ---
+transition: soft
+---
+
+<MemoryFrame />
+
+<!--
+【8】雪を見たことはありませんが、雪の結晶には小さな思い出があります。
+（ゆきを みた ことは ありませんが、ゆきの けっしょうには ちいさな おもいでが あります。）
+-->
+
+---
+transition: soft
+---
+
+<KousakuDiagram />
+
+<!--
+【9】子どものころ、私は工作が好きでした。
+（こどもの ころ、わたしは こうさくが すきでした。）
+-->
+
+---
 transition: wind
 clicks: 3
 ---
 
 <div class="h-full flex items-center gap-6">
   <div class="w-4/12 pl-6">
-    <h1>工作</h1>
-    <div class="steps">
-      <div class="step" :class="{ on: $clicks >= 0 }">クリスマス</div>
-      <div class="step" :class="{ on: $clicks >= 1 }">折る</div>
-      <div class="step" :class="{ on: $clicks >= 2 }">切る</div>
-      <div class="step" :class="{ on: $clicks >= 3 }">マンダラ</div>
+    <div class="stepword">
+      <h1 v-for="(w, i) in ['クリスマス', '折る', '切る', 'マンダラ']" :key="i"
+          class="sw" :class="{ on: $clicks === i || (i === 3 && $clicks > 3) }">{{ w }}</h1>
     </div>
   </div>
   <div class="w-8/12 h-full">
@@ -179,32 +198,28 @@ clicks: 3
 </div>
 
 <style>
-.steps { margin-top: 34px; display: flex; flex-direction: column; gap: 18px; font-family: 'Shippori Mincho', serif; font-size: 1.35rem; letter-spacing: .25em; }
-.step { opacity: .15; transition: opacity .8s, transform .8s; position: relative; padding-left: 26px; }
-.step::before { content: ''; position: absolute; left: 0; top: 50%; width: 12px; height: 1px; background: #e6cf9a; opacity: 0; transition: opacity .8s, width .8s; }
-.step.on { opacity: 1; }
-.step.on::before { opacity: 1; }
+.stepword { position: relative; height: 4rem; }
+.stepword .sw {
+  position: absolute; left: 0; top: 0; margin: 0; white-space: nowrap;
+  opacity: 0; filter: blur(8px); transform: translateY(8px);
+  transition: opacity .8s ease, filter .8s ease, transform .9s cubic-bezier(.3,.7,.3,1);
+}
+.stepword .sw.on { opacity: 1; filter: blur(0); transform: none; transition-delay: .25s; }
 </style>
 
 <!--
-【8】雪を見たことはありませんが、雪の結晶には小さな思い出があります。
-（ゆきを みた ことは ありませんが、ゆきの けっしょうには ちいさな おもいでが あります。）
-
-【9】子どものころ、私は工作が好きでした。
-（こどもの ころ、わたしは こうさくが すきでした。）
-
 【10】その一つが、クリスマスに飾る雪の結晶を作ることでした。
 （その ひとつが、クリスマスに かざる ゆきの けっしょうを つくる ことでした。）
 
 【11】[click] 紙を何回も折って、[click] まわりをはさみで切ると、[click] 毎回とてもきれいな形ができました。
 （かみを なんかいも おって、まわりを はさみで きると、まいかい とても きれいな かたちが できました。）
 
-【12】まるでマンダラのようでした。
-（まるで マンダラの ようでした。）
+【12】まるでマンダラのようですね。
+（まるで マンダラの ようですね。）
 -->
 
 ---
-transition: wind
+transition: soft
 ---
 
 <div class="h-full flex flex-col">
@@ -235,7 +250,7 @@ transition: wind
 
 ---
 transition: wind
-clicks: 7
+clicks: 9
 ---
 
 <div class="h-full pb-10">
@@ -249,7 +264,7 @@ clicks: 7
 【16】[click] 小さなちりの粒のまわりで、水が凍るところからです。
 （ちいさな ちりの つぶの まわりで、みずが こおる ところからです。）
 
-【17】ちりは、家のほこりよりもずっと小さくて、目に見えないつぶです。
+【17】[click] ちりは、家のほこりよりもずっと小さくて、目に見えないつぶです。
 （ちりは、いえの ほこりよりも ずっと ちいさくて、めに みえない つぶです。）
 
 【18】[click] 水が凍るとき、水の分子は六角形に並びます。
@@ -267,7 +282,7 @@ clicks: 7
 【22】[click] 落ちている間も、結晶は大きくなり続けます。
 （おちて いる あいだも、けっしょうは おおきく なり つづけます。）
 
-【23】気温や空気の中の水の、少しの違いで、一つ一つがまったく違う形になるのです。
+【23】[click] 気温や空気の中の水の、少しの違いで、一つ一つがまったく違う形になるのです。
 （きおんや くうきの なかの みずの、すこしの ちがいで、ひとつひとつが まったく ちがう かたちに なるのです。）
 
 【24】[click] さらに、結晶と結晶がくっついて、一つになることもあります。
@@ -275,62 +290,7 @@ clicks: 7
 -->
 
 ---
-transition: wind
-clicks: 3
----
-
-<div class="h-full flex flex-col">
-  <h1>白</h1>
-  <div class="flex-1 pb-10">
-    <WhiteSnow />
-  </div>
-</div>
-
-<!--
-【25】地面に落ちると、結晶は重なって、そのきれいな形はこわれてしまいます。
-（じめんに おちると、けっしょうは かさなって、その きれいな かたちは こわれて しまいます。）
-
-【26】[click] それでも、結晶と結晶の間には、たくさんの空気が残ります。
-（それでも、けっしょうと けっしょうの あいだには、たくさんの くうきが のこります。）
-
-【27】[click] 結晶は、本当は透明です。[click] でも、光が結晶と結晶の間で何回もはね返るので、雪は白く見えるのです。
-（けっしょうは、ほんとうは とうめいです。でも、ひかりが けっしょうと けっしょうの あいだで なんかいも はねかえるので、ゆきは しろく みえるのです。）
-
-【28】そしてそれこそが、冬の景色をまるで別の世界のように見せているのです。
-（そして それこそが、ふゆの けしきを まるで べつの せかいの ように みせて いるのです。）
--->
-
----
-transition: wind
-clicks: 3
----
-
-<div class="h-full">
-  <NakayaLab />
-</div>
-
-<!--
-【29】最後に、一人の日本人の科学者を紹介したいと思います。
-（さいごに、ひとりの にほんじんの かがくしゃを しょうかい したいと おもいます。）
-
-【30】中谷宇吉郎という科学者です。
-（なかや うきちろうと いう かがくしゃです。）
-
-【31】[click] 彼は1936年に、実験で、[click] 世界で初めて雪の結晶を作りました。
-（かれは せんきゅうひゃく さんじゅうろくねんに、じっけんで、せかいで はじめて ゆきの けっしょうを つくりました。）
-
-【32】最初の結晶は、なんとウサギの毛の先にできたのです。
-（さいしょの けっしょうは、なんと ウサギの けの さきに できたのです。）
-
-【33】[click] そして、気温と空気の中の水の量で、結晶の形が変わることを見つけました。
-（そして、きおんと くうきの なかの みずの りょうで、けっしょうの かたちが かわる ことを みつけました。）
-
-Dato por si preguntan: 12 de marzo de 1936, Universidad de Hokkaido. Nakaya era físico (物理学者). La superficie irregular del pelo de conejo (ウサギの毛, se lee "usagi no ke") sirve de semilla para que crezca un solo cristal limpio.
--->
-
----
-transition: wind
-clicks: 1
+transition: soft
 ---
 
 <div class="h-full flex items-center justify-center gap-24">
@@ -352,9 +312,6 @@ clicks: 1
         </foreignObject>
       </g>
     </svg>
-    <div class="read" :class="{ on: $clicks >= 1 }">
-      <span class="kw">形</span><span class="arrow" /><span class="kw">空</span>
-    </div>
   </div>
 </div>
 
@@ -373,25 +330,17 @@ clicks: 1
 .fo { width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; }
 .env-flake { opacity: 0; transform: translateY(40px); animation: float 2.4s 1.9s cubic-bezier(.2,.8,.2,1) forwards; }
 @keyframes float { to { opacity: 1; transform: translateY(-95px) rotate(30deg); } }
-.read { display: flex; align-items: center; gap: 18px; font-size: 1.6rem; opacity: 0; transition: opacity 1s, filter 1s; filter: blur(4px); }
-.read.on { opacity: 1; filter: blur(0); }
-.read .arrow { width: 60px; height: 1px; background: #e6cf9a; position: relative; }
-.read .arrow::after { content: ''; position: absolute; right: 0; top: -3px; width: 7px; height: 7px; border-top: 1px solid #e6cf9a; border-right: 1px solid #e6cf9a; transform: rotate(45deg); }
 </style>
 
 <!--
-【34】中谷博士は、「雪は天から送られた手紙である」という言葉を残しています。
-（なかや はかせは、「ゆきは てんから おくられた てがみで ある」と いう ことばを のこして います。）
+【25】中谷宇吉郎という科学者は、「雪は天から送られた手紙である」と言いました。
+（なかや うきちろうと いう かがくしゃは、「ゆきは てんから おくられた てがみで ある」と いいました。）
 
-【35】[click] 結晶の形を見ると、空の上がどんな天気か、わかるからです。
-（けっしょうの かたちを みると、そらの うえが どんな てんきか、わかる からです。）
-
-【36】私は、この言葉がとても好きです。
-（わたしは、この ことばが とても すきです。）
+Por si preguntan: la forma del cristal muestra la temperatura y el agua del aire allá arriba (como en la frase 23); por eso cada copo es como una carta del cielo. Nakaya fue el primero en crear copos en un laboratorio (1936, sobre un pelo de conejo).
 -->
 
 ---
-transition: wind
+transition: soft
 clicks: 1
 ---
 
@@ -415,12 +364,9 @@ clicks: 1
 </style>
 
 <!--
-【37】寒いのは苦手ですが、いつか本物の雪を見に行って、空からの手紙を自分の目で読んでみたいです。
-（さむいのは にがてですが、いつか ほんものの ゆきを みに いって、そらからの てがみを じぶんの めで よんで みたいです。）
+【26】いつか本物の雪を見て、空からの手紙を読んでみたいです。
+（いつか ほんものの ゆきを みて、そらからの てがみを よんで みたいです。）
 
-【38】みなさんも、いつか雪を見るときは、ぜひ手紙を読むように、雪の結晶をよく見てみてください。
-（みなさんも、いつか ゆきを みる ときは、ぜひ てがみを よむ ように、ゆきの けっしょうを よく みて みて ください。）
-
-【39】[click] ご清聴ありがとうございました。
+【27】[click] ご清聴ありがとうございました。
 （ごせいちょう ありがとう ございました。）
 -->

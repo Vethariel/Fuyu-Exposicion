@@ -97,3 +97,10 @@
 #slideshow .slidev-page:not(.slidev-page-active) *::after {
   animation-play-state: paused !important;
 }
+
+/* ---------- Transición "soft": fundido suave dentro de una misma sección ---------- */
+.soft-enter-active, .soft-leave-active {
+  transition: opacity 0.9s cubic-bezier(.4, 0, .2, 1), filter 0.9s cubic-bezier(.4, 0, .2, 1);
+}
+.soft-enter-active { transition-delay: 0.35s; }
+.soft-enter-from, .soft-leave-to { opacity: 0; filter: blur(6px); }
