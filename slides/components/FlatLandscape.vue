@@ -14,7 +14,7 @@ const ridges = [
 ]
 const close = (d: string) => `${d} L900,420 L0,420 Z`
 
-defineProps<{ sparkle?: boolean }>()
+defineProps<{ sparkle?: boolean, focus?: boolean }>()
 
 // altura de una cresta en x (interpolación lineal entre sus puntos)
 const pts = (d: string) => [...d.matchAll(/(\d+),(\d+)/g)].map(m => [+m[1], +m[2]])
@@ -75,6 +75,7 @@ const star4 = (s: number) => `M0,${-s} L${s * 0.22},${-s * 0.22} L${s},0 L${s * 
       </linearGradient>
       <clipPath id="snowclip">
         <path :d="close(ridges[2])" />
+        <rect x="-300" y="419" width="1500" height="600" />
       </clipPath>
       <linearGradient id="sweep" x1="0" y1="0" x2="1" y2="0">
         <stop offset="0%" stop-color="#ffffff" stop-opacity="0" />
@@ -88,6 +89,8 @@ const star4 = (s: number) => `M0,${-s} L${s * 0.22},${-s * 0.22} L${s},0 L${s * 
     </defs>
 
     <rect width="900" height="420" fill="url(#sky)" />
+    <!-- foco: la cámara se acerca a la nieve antes de revelar el copo -->
+    <g class="world" :class="{ focus }">
     <g class="l l0">
       <circle v-for="(s, i) in stars" :key="i" :cx="s.x" :cy="s.y" :r="s.r" class="star" :style="{ animationDelay: `${s.d}s` }" />
       <circle cx="720" cy="86" r="110" fill="url(#moonglow)" />
@@ -105,13 +108,15 @@ const star4 = (s: number) => `M0,${-s} L${s * 0.22},${-s * 0.22} L${s},0 L${s * 
     </g>
     <g class="l l3">
       <path :d="close(ridges[2])" fill="url(#m2)" />
+      <!-- nieve extra bajo el borde: solo se ve durante el acercamiento -->
+      <rect x="-300" y="419" width="1500" height="600" fill="#b8cbe4" />
       <path :d="ridges[2]" class="ridge strong" />
     </g>
 
     <!-- 真っ白: la nieve brilla -->
     <g :class="{ on: sparkle }" class="shine">
       <g clip-path="url(#snowclip)">
-        <rect x="0" y="280" width="900" height="140" fill="#ffffff" class="glow" />
+        <rect x="-300" y="280" width="1500" height="740" fill="#ffffff" class="glow" />
         <rect x="-260" y="280" width="220" height="140" fill="url(#sweep)" class="sweep" />
       </g>
       <g v-for="(s, i) in sparks" :key="i" :transform="`translate(${s.x.toFixed(1)} ${s.y.toFixed(1)})`">
@@ -121,11 +126,34 @@ const star4 = (s: number) => `M0,${-s} L${s * 0.22},${-s * 0.22} L${s},0 L${s * 
         </g>
       </g>
     </g>
+    </g>
+
+    <!-- destello que crece en el centro del acercamiento (no se escala con el mundo) -->
+    <g class="glint" :class="{ on: focus }" transform="translate(450 232)">
+      <circle r="70" class="glint-halo" />
+      <g class="glint-star">
+        <path :d="star4(42)" />
+        <path :d="star4(22)" transform="rotate(45)" class="thin" />
+        <circle r="5" />
+      </g>
+    </g>
   </svg>
 </template>
 
 <style scoped>
 .land { width: 100%; height: 100%; border-radius: 4px; }
+.world { transform-origin: 450px 372px; transition: transform 3.4s cubic-bezier(.45,0,.2,1), filter 3.4s ease; }
+.world.focus { transform: translate(0px, -140px) scale(2.3); filter: brightness(.92); }
+.glint { opacity: 0; transition: opacity 1.2s ease 1.4s; }
+.glint.on { opacity: 1; }
+.glint-halo { fill: url(#moonglow); opacity: 1; }
+.glint-star { transform-box: fill-box; transform-origin: center; transform: scale(0); }
+.glint.on .glint-star { animation: glintgrow 2.6s 1.4s cubic-bezier(.2,.8,.2,1) forwards, glintspin 9s 1.4s linear infinite; }
+.glint-star path { fill: #ffffff; filter: drop-shadow(0 0 2px rgba(70,110,180,.95)) drop-shadow(0 0 10px rgba(255,255,255,1)); }
+.glint-star path.thin { opacity: .6; }
+.glint-star circle { fill: #e6cf9a; }
+@keyframes glintgrow { from { transform: scale(0); } to { transform: scale(1); } }
+@keyframes glintspin { from { rotate: 0deg; } to { rotate: 360deg; } }
 .ridge { fill: none; stroke: rgba(255,255,255,.75); stroke-width: 1; stroke-linejoin: round; }
 .ridge.strong { stroke: rgba(255,255,255,.95); }
 .star { fill: #fff; animation: twinkle 4s ease-in-out infinite alternate; }

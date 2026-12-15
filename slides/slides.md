@@ -108,20 +108,24 @@ clicks: 2
 
 ---
 transition: wind
+clicks: 2
 ---
 
 <div class="absolute inset-0">
-  <FlatLandscape :sparkle="$clicks >= 1" />
-  <div class="land-text">
+  <FlatLandscape :sparkle="$clicks >= 1" :focus="$clicks >= 2" />
+  <div class="land-text" :class="{ away: $clicks >= 2 }">
     <div class="big mincho">別の世界</div>
-    <div v-click class="small mincho">真っ白</div>
+    <div class="small mincho" :class="{ off: $clicks < 1 }">真っ白</div>
   </div>
 </div>
 
 <style>
 .land-text { position: absolute; left: 70px; top: 60px; }
 .land-text .big { font-size: 2.6rem; letter-spacing: .3em; opacity: 0; animation: fadein 1.6s 1.6s forwards; text-shadow: 0 0 18px rgba(10,19,48,.6); }
-.land-text .small { font-size: 1.5rem; letter-spacing: .4em; margin-top: 14px; color: #e6cf9a; }
+.land-text .small { font-size: 1.5rem; letter-spacing: .4em; margin-top: 14px; color: #e6cf9a; transition: opacity .8s ease, filter .8s ease, transform .8s ease; }
+.land-text .small.off { opacity: 0; filter: blur(4px); transform: translateY(8px); }
+.land-text { transition: opacity 1.2s ease, filter 1.2s ease; }
+.land-text.away { opacity: 0; filter: blur(6px); }
 @keyframes fadein { from { opacity: 0; filter: blur(6px); } to { opacity: 1; filter: blur(0); } }
 </style>
 
@@ -132,7 +136,10 @@ transition: wind
 【6】[click] 真っ白な景色は、本当にきれいだと思います。
 （まっしろな けしきは、ほんとうに きれいだと おもいます。）
 
-→ Al pasar a la siguiente diapositiva llega la primera ráfaga de copos.
+【7】[click] そして、この景色を作っているのは、……
+（そして、この けしきを つくって いるのは、……）
+
+→ Haz el siguiente clic justo al decir 「雪の結晶」: llega la primera ráfaga de copos.
 -->
 
 ---
@@ -149,12 +156,12 @@ transition: soft
 <style>
 .reveal-flake { animation: slowspin 80s linear infinite; }
 @keyframes slowspin { to { transform: rotate(360deg); } }
-.reveal-title { font-size: 3.4rem !important; letter-spacing: .35em !important; opacity: 0; animation: appear 2s 2.6s forwards; }
+.reveal-title { font-size: 3.4rem !important; letter-spacing: .35em !important; opacity: 0; animation: appear 1.8s 1.5s forwards; }
 @keyframes appear { from { opacity: 0; filter: blur(8px); } to { opacity: 1; filter: blur(0); } }
 </style>
 
 <!--
-【7】そして、この景色を作っているのは、「雪の結晶」です。英語で言うと、スノーフレークです。
+【7】（…この景色を作っているのは、）「雪の結晶」です。英語で言うと、スノーフレークです。
 （そして、この けしきを つくって いるのは、「ゆきの けっしょう」です。えいごで いうと、スノーフレークです。）
 -->
 
